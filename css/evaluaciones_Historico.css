@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #A47DAB;
+    color: white;
+}
+
+main {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    width: 100%;
+    height: 10vh;
+    background-color: #f8f8f8;
+    display: flex;
+    align-items: center;
+}
+
+input {
+    width: 80%;
+    border: none;
+    background-color: #e4e4e4;
+    padding: 15px 20px;
+    border-radius: 20px;
+}
+
+span {
+    color: gray;
+    transition: 0.2s;
+    scale: 1.3;
+}
+
+span:hover {
+    scale: 1.4;
+    color: #9b43ff;
+}
+
+#searchBar {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: gray;
+}
+
+.history {
+    width: 85%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+}
+
+.historyTable {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    table {
+        font-family: Arial, Helvetica, sans-serif;
+        width: 80%;
+        border-collapse: collapse;
+        margin: 20px 0;
+    }
+
+    th {
+        background-color: #A47DAB;
+        color: white;
+        padding: 15px;
+        text-transform: uppercase;
+        font-size: 0.85em;
+        text-align: center;
+    }
+
+    td {
+        padding: 20px;
+        text-align: center;
+        border: 1px solid #eee;
+        transition: 0.3s;
+    }
+}
+
+#navOpts {
+    width: 65%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+}
+
+#navOpts img {
+    width: 70px;
+    border-radius: 50%;
+}
+
+#profile {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#profileInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#sidebar {
+    width: 15%;
+    min-height: 100vh;
+    background-color: #D3D3FF;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebarHead {
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #b2b2ff;
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+.sideBarOpt {
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    padding: 25px;
+    transition: 0.2s;
+}
+
+.sideBarOpt:hover {
+    scale: 1.02;
+    background-color: #efefff;
+    color: #A47DAB;
+}
+
+nav {
+    width: 100%;
+    height: 10vh;
+    background-color: #f8f8f8;
+    display: flex;
+    align-items: center;
+}
+
+input {
+    width: 80%;
+    border: none;
+    background-color: #e4e4e4;
+    padding: 15px 20px;
+    border-radius: 20px;
+}
+
+#searchBar {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: gray;
+}
+
+#navOpts {
+    width: 65%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+}
+
+#navOpts img {
+    width: 70px;
+    border-radius: 50%;
+}
+
+#profile {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#profileInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainContent {
+    width: 85%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    background-color: #A47DAB;
+    color: white;
+    font-size: 18px;
+
+    div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        span {
+            color: white;
+        }
+    }
+}
+
+footer img {
+    border-radius: 50%;
+    width: 200px;
+}

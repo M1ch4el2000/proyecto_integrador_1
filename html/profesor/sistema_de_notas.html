@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEIM Toma de Notas</title>
+    <link rel="stylesheet" href="../../css/Profesor/sistema_de_notas.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="icon" type="img/logo" href="../../imgs/iconoSEIM.png">
+</head>
+
+<body>
+    <header>
+        <h1>SEIM Docentes</h1>
+    </header>
+
+    <main>
+        <section id="sidebar">
+            <article class="sidebarHead">
+                <h1>SEIM Estudiantes</h1>
+                <p>Educación al alcance</p>
+            </article>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">dashboard</span><a
+                    href="../profesor/interfaz_Profesor.html">Inicio</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">developer_board</span><a
+                    href="../profesor/evaluaciones_Profesor.html">Evaluaciones</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">grading</span><a
+                    href="../profesor/periodos_Profesor.html">Periodos
+                    Académicos</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">group</span><a href="../profesor/grupos_Profesor.html">Grupos
+                    asignados</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">stylus</span><a
+                    href="../profesor/asignaturas_Profesor.html">Asignaturas</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">breaking_news_alt_1</span><a
+                    href="../profesor/boletin_Profesor.html">Generar Boletines</a>
+            </div>
+        </section>
+
+        <section class="mainContent">
+            <nav>
+                <div id="searchBar">
+                    <span class="material-symbols-outlined">search</span>
+                    <input type="text" placeholder="Buscar...">
+                </div>
+                <div id="navOpts">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="material-symbols-outlined">settings</span>
+                    <span class="material-symbols-outlined"
+                            onclick="window.location.href='../../html/login.html'">logout</span>
+                <div id="profile">
+                        <div id="profileInfo">
+                            <h3>Andrés Castañeda</h3>
+                            <p>Docente</p>
+                        </div>
+                        <img src="../../imgs/profesor/profesor_profile_picture.png">
+                    </div>
+                </div>
+            </nav>
+
+            <div class="simulador-box">
+                <div class="simulador-head">
+                    <h2>Formulario de Notas</h2>
+                    <p>Introduzca las notas del/la estudiante.</p>
+                </div>
+
+                <div class="simulador-inputs">
+                    <div class="select-field">
+                        <label>Estudiante:</label>
+                        <select id="select-estudiante">
+                            <option value="vanessa">Vanessa Rodriguez (Código: 2026-A)</option>
+                            <option value="">Susana Hidalgo (Código: 2026-A)</option>
+                            <option value="">Marta María (Código: 2026-A)</option>
+                            <option value="">José Antonio (Código: 2026-A)</option>
+                            <option value="">Lina Martinez (Código: 2026-A)</option>
+                            <option value="">Armando Loaiza (Código: 2026-A)</option>
+                            <option value="">Oriana Estrada (Código: 2026-A)</option>
+                            <option value="">David Restrepo (Código: 2026-A)</option>
+                            <option value="carlos">Carlos Mendoza (Código: 2026-B)</option>
+                        </select>
+                    </div>
+                    <div class="select-field">
+                        <label>Asignatura:</label>
+                        <select id="select-materia">
+                            <option value="math">Matemáticas</option>
+                            <option value="chem">Química</option>
+                            <option value="social">Sociales</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="simulador-cards">
+                    <div class="card-nota math">
+                        <h4>Exámenes (40%)</h4>
+                        <input type="number" id="nota-examenes" class="input-valor" min="0" max="5" step="0.1"
+                            value="0.0">
+                    </div>
+                    <div class="card-nota chem">
+                        <h4>Talleres (35%)</h4>
+                        <input type="number" id="nota-talleres" class="input-valor" min="0" max="5" step="0.1"
+                            value="0.0">
+                    </div>
+                    <div class="card-nota social">
+                        <h4>Autoeval. (25%)</h4>
+                        <input type="number" id="nota-auto" class="input-valor" min="0" max="5" step="0.1" value="0.0">
+                    </div>
+                </div>
+
+                <div class="simulador-resultado">
+                    <h3>Previsualización Nota Final</h3>
+                    <div id="nota-final-display">0.0</div>
+                    <p id="estado-display">Calculando...</p>
+
+                    <div class="btn-group">
+                        <button class="btn-clear" onclick="window.location.reload();">Reiniciar</button>
+                        <button class="btn-submit" onclick="alert('Notas guardadas en el sistema SEIM.');">Guardar en
+                            SEIM</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 SEIM - Sistema de Evaluación Institucional Modular</p>
+        <div>
+            <p>Nuestras redes</p>
+            <span class="material-symbols-outlined">forward</span>
+        </div>
+    </footer>
+
+    <script>
+        function calcularNota() {
+            const nExamenes = parseFloat(document.getElementById('nota-examenes').value) || 0;
+            const nTalleres = parseFloat(document.getElementById('nota-talleres').value) || 0;
+            const nAuto = parseFloat(document.getElementById('nota-auto').value) || 0;
+
+            const total = (nExamenes * 0.40) + (nTalleres * 0.35) + (nAuto * 0.25);
+
+            const display = document.getElementById('nota-final-display');
+            const estado = document.getElementById('estado-display');
+
+            display.innerText = total.toFixed(1);
+
+            if (total >= 3.0) {
+                display.style.color = "#A47DAB";
+                estado.innerText = "Aprobado";
+                estado.style.color = "#4CAF50";
+            } else {
+                display.style.color = "#ef5350";
+                estado.innerText = "Reprobado";
+                estado.style.color = "#ef5350";
+            }
+        }
+
+        document.querySelectorAll('.input-valor').forEach(input => {
+            input.addEventListener('input', calcularNota);
+        });
+
+        calcularNota();
+    </script>
+</body>
+
+</html>

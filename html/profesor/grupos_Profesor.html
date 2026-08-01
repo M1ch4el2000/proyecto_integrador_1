@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="../../css/Profesor/grupos_Profesor.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="icon" type="image/logo" href="../../imgs/iconoSEIM.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEIM - Grupos asignados</title>
+</head>
+
+<body>
+    <header>
+        <h1>SEIM Docentes</h1>
+    </header>
+    <main>
+        <section id="sidebar">
+            <article class="sidebarHead">
+                <h1>SEIM Docentes</h1>
+                <p>Educación al alcance</p>
+            </article>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">dashboard</span><a
+                    href="../profesor/interfaz_Profesor.html">Inicio</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">star_rate_half</span><a
+                    href="../profesor/sistema_de_notas.html">Calificar
+                    Estudiantes</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">developer_board</span><a
+                    href="../profesor/evaluaciones_Profesor.html">Evaluaciones</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">grading</span><a
+                    href="../profesor/periodos_Profesor.html">Periodos
+                    Académicos</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">stylus</span><a href="../profesor/asignaturas_Profesor.html">Asignaturas</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">breaking_news_alt_1</span><a
+                    href="../profesor/boletin_Profesor.html">Generar Boletines</a>
+            </div>
+        </section>
+        <section class="mainContent">
+            <nav>
+                <div id="searchBar">
+                    <span class="material-symbols-outlined">search</span><input type="text" placeholder="Buscar...">
+                </div>
+                <div id="navOpts">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="material-symbols-outlined">settings</span>
+                    <span class="material-symbols-outlined"
+                        onclick="window.location.href='../html/login.html'">logout</span>
+
+                    <div id="profile">
+                        <div id="profileInfo">
+                            <h3>Andrés Castañeda</h3>
+                            <p>Docente</p>
+                        </div>
+                        <img src="../../imgs/profesor/profesor_profile_picture.png" title="Foto de Perfil"
+                            alt="Foto_De_Perfil">
+                    </div>
+            </nav>
+            <h1 style="margin: 50px 0 50px 0;">Grupos bajo tu cargo</h1>
+            <section id="tablas">
+                <article>
+                    <select id="selectTabla" onchange="mostrarTabla()" autocomplete="off">
+                        <option value="default" disabled selected>Seleccione una opción</option>
+                        <option value="10A">10 - A</option>
+                        <option value="9C">9 - C</option>
+                        <option value="11B">11 - B</option>
+                        <option value="8D">8 - D</option>
+                        <option value="10B">10 - B</option>
+                    </select>
+                </article>
+                <article>
+                    <table id="10A" class="tablaOculta">
+                        <thead>
+                            <tr>
+                                <th>Alumno/a</th>
+                                <th>Id.</th>
+                                <th>Correo Institucional</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Andrés Martinez</td>
+                                <td>2747738</td>
+                                <td>martinez.andres@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Juliana Restrepo</td>
+                                <td>3882283</td>
+                                <td>restrepo.juliana@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Marta María</td>
+                                <td>3383651</td>
+                                <td>maria.marta@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>José Estrada</td>
+                                <td>9116252</td>
+                                <td>estrada.jose@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Julian Maldonado</td>
+                                <td>1263311</td>
+                                <td>maldonado.julian@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Vanessa Osorio</td>
+                                <td>1006422</td>
+                                <td>osorio.vanessa@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Liliana Obando</td>
+                                <td>4332552</td>
+                                <td>obando.liliana@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Hector Balboa</td>
+                                <td>0967727</td>
+                                <td>balboa.hector@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Susana Hidalgo</td>
+                                <td>9654978</td>
+                                <td>hidalgo.susana@seim.net</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table id="9C" class="tablaOculta">
+                        <thead>
+                            <tr>
+                                <th>Alumno/a</th>
+                                <th>Id.</th>
+                                <th>Correo Institucional</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Berto Jimnez</td>
+                                <td>4888438</td>
+                                <td>jimenez.berto@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Lina Acosta</td>
+                                <td>4237886</td>
+                                <td>acosta.lina@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Alicia Cuevas</td>
+                                <td>3474373</td>
+                                <td>cuevas.alicia@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Santiago Mejía</td>
+                                <td>6333783</td>
+                                <td>mejia.santiago@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Belinda Carrasco</td>
+                                <td>0834756</td>
+                                <td>carrasco.belinda@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Omar Peña</td>
+                                <td>6932488</td>
+                                <td>peña.omar@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Gerardo Cabales</td>
+                                <td>3536373</td>
+                                <td>cabales.gerardo@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Diomedez Peñalosa</td>
+                                <td>4638342</td>
+                                <td>peñalosa.diomedez@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Oriana Tabazco</td>
+                                <td>4367869</td>
+                                <td>tabazo.oriana@seim.net</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table id="11B" class="tablaOculta">
+                        <thead>
+                            <tr>
+                                <th>Alumno/a</th>
+                                <th>Id.</th>
+                                <th>Correo Institucional</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Mateo Valencia</td>
+                                <td>10293847</td>
+                                <td>valencia.mateo@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Camila Rivas</td>
+                                <td>29384756</td>
+                                <td>rivas.camila@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Julián Arango</td>
+                                <td>56473829</td>
+                                <td>arango.julian@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Valeria Ospina</td>
+                                <td>84756372</td>
+                                <td>ospina.valeria@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Esteban Gaviria</td>
+                                <td>92837465</td>
+                                <td>gaviria.esteban@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Luciana Betancur</td>
+                                <td>47586930</td>
+                                <td>betancur.luciana@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Sebastián Henao</td>
+                                <td>38475619</td>
+                                <td>henao.sebastian@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Mariana Restrepo</td>
+                                <td>59483726</td>
+                                <td>restrepo.mariana@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Andrés Montoya</td>
+                                <td>73849501</td>
+                                <td>montoya.andres@seim.net</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table id="8D" class="tablaOculta">
+                        <thead>
+                            <tr>
+                                <th>Alumno/a</th>
+                                <th>Id.</th>
+                                <th>Correo Institucional</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Daniela Hurtado</td>
+                                <td>15849302</td>
+                                <td>hurtado.daniela@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Nicolás Figueroa</td>
+                                <td>72940183</td>
+                                <td>figueroa.nicolas@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Sofía Cárdenas</td>
+                                <td>48592017</td>
+                                <td>cardenas.sofia@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Felipe Zuleta</td>
+                                <td>66374829</td>
+                                <td>zuleta.felipe@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Valentina Borja</td>
+                                <td>33948576</td>
+                                <td>borja.valentina@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Alejandro Múnera</td>
+                                <td>99283746</td>
+                                <td>munera.alejandro@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Gabriela Serna</td>
+                                <td>22837465</td>
+                                <td>serna.gabriela@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Tomás Echeverry</td>
+                                <td>88473625</td>
+                                <td>echeverry.tomas@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Isabela Salazar</td>
+                                <td>55473628</td>
+                                <td>salazar.isabela@seim.net</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table id="10B" class="tablaOculta">
+                        <thead>
+                            <tr>
+                                <th>Alumno/a</th>
+                                <th>Id.</th>
+                                <th>Correo Institucional</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Javier Osorio</td>
+                                <td>11223344</td>
+                                <td>osorio.javier@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Elena Villegas</td>
+                                <td>55667788</td>
+                                <td>villegas.elena@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Mauricio Londoño</td>
+                                <td>99887766</td>
+                                <td>londono.mauricio@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Natalia Pineda</td>
+                                <td>44332211</td>
+                                <td>pineda.natalia@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Ricardo Uribe</td>
+                                <td>66778899</td>
+                                <td>uribe.ricardo@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Andrea Cadavid</td>
+                                <td>12123434</td>
+                                <td>cadavid.andrea@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Samuel Duque</td>
+                                <td>56567878</td>
+                                <td>duque.samuel@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Paula Bedoya</td>
+                                <td>90901212</td>
+                                <td>bedoya.paula@seim.net</td>
+                            </tr>
+                            <tr>
+                                <td>Diego Quintana</td>
+                                <td>34345656</td>
+                                <td>quintana.diego@seim.net</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </article>
+            </section>
+        </section>
+    </main>
+    <script>
+        function mostrarTabla() {
+            // 1. Obtener el valor seleccionado
+            let seleccion = document.getElementById('selectTabla').value;
+
+            // 2. Ocultar TODAS las tablas primero
+            let tablas = document.querySelectorAll('table');
+            tablas.forEach(tabla => {
+                tabla.style.display = 'none';
+            });
+
+            // 3. Si se seleccionó algo, mostrar la tabla específica
+            if (seleccion !== "") {
+                document.getElementById(seleccion).style.display = 'table';
+            }
+        }
+    </script>
+    <footer>
+        <img src="../../imgs/iconoSEIM.png">
+        <p>© 2026 SEIM - Sistema de Evaluación Institucional Modular</p>
+        <div>
+            <p>Nuestras redes</p>
+            <span class="material-symbols-outlined">forward</span>
+        </div>
+    </footer>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEIM - Evaluaciones</title>
+    <link rel="icon" type="image/logo" href="../imgs/iconoSEIM.png">
+    <link rel="stylesheet" href="../css/evaluaciones.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<header>
+        <h1>SEIM Estudiantes</h1>
+    </header>
+    <main>
+        
+        <section class="sidebar">
+            <article class="sidebarHead">
+                <h1>SEIM Estudiantes</h1>
+                <p>Educación al alcance</p>
+            </article>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">dashboard</span><a href="../html/index.html">Inicio</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">checkbook</span><a href="../html/asignaturas.html">Asignaturas</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">breaking_news_alt_1</span><a href="../html/certificado_Estudiante.html">Certificado Estudiantil</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">schedule</span><a href="../html/horarios_Estudiante.html">Horarios</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">feedback</span><a href="../html/reportes.html">Reportes</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">dashboard</span><a href="../html/plantillas.html">Generar Boletines</a>
+            </div>
+        </section>
+
+        
+        <section class="content">
+            <nav>
+                <div id="searchBar">
+                    <span class="material-symbols-outlined">search</span><input type="text" placeholder="Buscar...">
+                </div>
+                <div id="navOpts">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="material-symbols-outlined">settings</span>
+                    <span class="material-symbols-outlined" onclick="window.location.href='../html/login.html'">logout</span>
+                    <div id="profile">
+                        <div id="profileInfo">
+                            <h3>Vanessa Rodriguez</h3>
+                            <p>Estudiante</p>
+                        </div>
+                        <img src="../imgs/profile Pic.png" title="Foto de Perfil" alt="Foto_De_Perfil">
+                    </div>
+                </div>
+            </nav>
+
+            
+            <div class="scheduleHeader">
+                <h2>Estado de Calificaciones</h2>
+                <button onclick="window.location.href='../html/evaluaciones_Historico.html'">Ver Histórico</button>
+            </div>
+
+            <table class="scheduleTable">
+                <thead>
+                    <tr>
+                        <th>Materia</th>
+                        <th>Evaluación</th>
+                        <th>Fecha de Entrega</th>
+                        <th>Estado</th>
+                        <th>Nota</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="math">Matemáticas</td>
+                        <td>Examen de Geometría</td>
+                        <td>10/05/2026</td>
+                        <td><strong>Calificada</strong></td>
+                        <td style="font-weight: bold; color: #A47DAB;">4.5</td>
+                    </tr>
+                    <tr>
+                        <td class="chem">Química</td>
+                        <td>Taller de Hidrocarburos</td>
+                        <td>12/05/2026</td>
+                        <td><em style="color: #666;">En Revisión</em></td>
+                        <td>--</td>
+                    </tr>
+                    <tr>
+                        <td class="social">Sociales</td>
+                        <td>Proyecto de Geopolítica</td>
+                        <td>05/05/2026</td>
+                        <td><strong>Calificada</strong></td>
+                        <td style="font-weight: bold; color: #A47DAB;">5.0</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            
+            <div class="scheduleHeader" style="margin-top: 50px;">
+                <h2>Evaluaciones Pendientes</h2>
+            </div>
+
+            <div class="nextClasses">
+                
+                <div class="nextCard philo"> 
+                    <div class="icon">
+                        <i class="fas fa-exclamation-circle" style="font-size: 24px; color: #A47DAB;"></i>
+                    </div>
+                    <div>
+                        <p><strong>Ensayo: Ética y Moral</strong></p>
+                        <small>Materia: Filosofía | Límite: 20 de Mayo</small>
+                    </div>
+                </div>
+
+                
+                <div class="nextCard english"> 
+                    <div class="icon">
+                        <i class="fas fa-headphones" style="font-size: 24px; color: #A47DAB;"></i>
+                    </div>
+                    <div>
+                        <p><strong>Listening Test: Unit 5</strong></p>
+                        <small>Materia: Inglés | Límite: Mañana</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+    <img src="../imgs/iconoSEIM.png">
+    <p>© 2026 SEIM - Sistema de Evaluación Institucional Modular</p>
+    <div>
+        <p>Nuestras redes</p>
+        <span class="material-symbols-outlined">forward</span>
+    </div>
+  </footer>
+
+</body>
+</html>

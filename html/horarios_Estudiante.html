@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="../css/horarios_Estudiante.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="icon" type="image/logo" href="../imgs/iconoSEIM.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEIM Estudiantes</title>
+</head>
+
+<body>
+    <header>
+        <h1>SEIM Estudiantes</h1>
+    </header>
+    <main>
+        <section id="sidebar">
+            <article class="sidebarHead">
+                <h1>SEIM Estudiantes</h1>
+                <p>Educación al alcance</p>
+            </article>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">dashboard</span><a href="../html/index.html">Inicio</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">grading</span><a href="../html/evaluaciones.html">Evaluaciones</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">checkbook</span><a href="../html/asignaturas.html">Asignaturas</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">breaking_news_alt_1</span><a href="../html/certificado_Estudiante.html">Certificado Estudiantil</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">feedback</span><a href="../html/reportes.html">Reportes</a>
+            </div>
+            <div class="sideBarOpt">
+                <span class="material-symbols-outlined">dashboard</span><a href="../html/plantillas.html">Generar Boletines</a>
+            </div>
+        </section>
+        <section class="mainContent">
+            <nav>
+                <div id="searchBar">
+                    <span class="material-symbols-outlined">search</span><input type="text" placeholder="Buscar...">
+                </div>
+                <div id="navOpts">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="material-symbols-outlined">settings</span>
+                    <span class="material-symbols-outlined"
+                        onclick="window.location.href='../html/login.html'">logout</span>
+
+                    <div id="profile">
+                        <div id="profileInfo">
+                            <h3>Vanessa Rodriguez</h3>
+                            <p>Estudiante</p>
+                        </div>
+                        <img src="../imgs/profile Pic.png" title="Foto de Perfil" alt="Foto_De_Perfil">
+                    </div>
+                </div>
+            </nav>
+            <article class="scheduleHeader">
+                <div>
+                    <h1>Tus clases</h1>
+                    <p>Consulta tu horario semanal y próximas materias.</p>
+                </div>
+                <button>Descargar horario</button>
+            </article>
+
+            <section class="scheduleContainer">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Hora</th>
+                            <th>Lunes</th>
+                            <th>Martes</th>
+                            <th>Miércoles</th>
+                            <th>Jueves</th>
+                            <th>Viernes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        <tr>
+                            <td>7:00 AM - 8:00 AM</td>
+                            <td><span class="material-symbols-outlined">calculate</span>Matemáticas</td>
+                            <td><span class="material-symbols-outlined">menu_book</span>Inglés</td>
+                            <td><span class="material-symbols-outlined">calculate</span>Matemáticas</td>
+                            <td><span class="material-symbols-outlined">flag</span>Sociales</td>
+                            <td><span class="material-symbols-outlined">experiment</span>Química</td>
+                        </tr>
+
+                        <tr>
+                            <td>8:00 AM - 9:00 AM</td>
+                            <td><span class="material-symbols-outlined">calculate</span>Matemáticas</td>
+                            <td><span class="material-symbols-outlined">menu_book</span>Inglés</td>
+                            <td><span class="material-symbols-outlined">calculate</span>Matemáticas</td>
+                            <td><span class="material-symbols-outlined">flag</span>Sociales</td>
+                            <td><span class="material-symbols-outlined">experiment</span>Química</td>
+                        </tr>
+
+                        <tr style="background-color: #e7f8ff; font-weight: bold;">
+                            <td>9:00 AM - 9:30 AM</td>
+                            <td colspan="5">RECESO / DESCANSO</td>
+                        </tr>
+
+                        <tr>
+                            <td>9:30 AM - 10:30 AM</td>
+                            <td class="chem"><span class="material-symbols-outlined">experiment</span>Química</td>
+                            <td class="social"><span class="material-symbols-outlined">flag</span>Sociales</td>
+                            <td class="philo"><span class="material-symbols-outlined">cognition_2</span>Filosofía</td>
+                            <td class="english"><span class="material-symbols-outlined">menu_book</span>Inglés</td>
+                            <td class="math"><span class="material-symbols-outlined">calculate</span>Matemáticas</td>
+                        </tr>
+
+                        <tr>
+                            <td>10:30 AM - 11:30 AM</td>
+                            <td class="chem"><span class="material-symbols-outlined">experiment</span>Química</td>
+                            <td class="social"><span class="material-symbols-outlined">flag</span>Sociales</td>
+                            <td class="philo"><span class="material-symbols-outlined">cognition_2</span>Filosofía</td>
+                            <td class="english"><span class="material-symbols-outlined">menu_book</span>Inglés</td>
+                            <td class="math"><span class="material-symbols-outlined">calculate</span>Matemáticas</td>
+                        </tr>
+
+                        <tr>
+                            <td>11:30 AM - 12:30 PM</td>
+                            <td class="philo"><span class="material-symbols-outlined">cognition_2</span>Filosofía</td>
+                            <td class="math"><span class="material-symbols-outlined">calculate</span>Matemáticas</td>
+                            <td class="chem"><span class="material-symbols-outlined">experiment</span>Química</td>
+                            <td class="english"><span class="material-symbols-outlined">menu_book</span>Inglés</td>
+                            <td class="social"><span class="material-symbols-outlined">flag</span>Sociales</td>
+                        </tr>
+
+                        <tr>
+                            <td>12:30 PM - 1:30 PM</td>
+                            <td class="philo"><span class="material-symbols-outlined">cognition_2</span>Filosofía</td>
+                            <td class="math"><span class="material-symbols-outlined">calculate</span>Matemáticas</td>
+                            <td class="chem"><span class="material-symbols-outlined">experiment</span>Química</td>
+                            <td class="english"><span class="material-symbols-outlined">menu_book</span>Inglés</td>
+                            <td class="social"><span class="material-symbols-outlined">flag</span>Sociales</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </section>
+    </main>
+    <footer>
+        <img src="../imgs/iconoSEIM.png">
+        <p>© 2026 SEIM - Sistema de Evaluación Institucional Modular</p>
+        <div>
+            <p>Nuestras redes</p>
+            <span class="material-symbols-outlined">forward</span>
+        </div>
+    </footer>

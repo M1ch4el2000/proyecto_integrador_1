@@ -1,0 +1,285 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+a, p, h1, h2, h3, h4, h5, h6{
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+body {
+    width: 100%;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    display: flex;
+    flex: 1;
+}
+
+header{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #A47DAB;
+    color: white;
+}
+nav{
+    width: 100%;
+    height: 10vh;
+    background-color: #f8f8f8;
+    display: flex;
+    align-items: center;
+}
+input{
+    width: 80%;
+    border: none;
+    border-radius: 40px;
+    background-color: #e4e4e4;
+    padding: 15px 20px;
+}
+#searchBar{
+    width: 35%;
+    display: flex;
+    border-radius: 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: gray;
+}
+#navOpts{
+    width: 65%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+}
+#navOpts img{
+    width: 70px;
+    border-radius: 50%;
+}
+#profile{
+    width:30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#profileInfo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.sidebarHead{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #b2b2ff;
+    h1{
+        font-size: 24px;
+    }
+}
+.sidebar{
+    width: 15%;
+    min-height: auto;
+    background-color: #D3D3FF;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+.sideBarOpt{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    padding: 25px;
+    transition: 0.2s;
+}
+.sideBarOpt:hover{
+    scale: 1.02;
+    background-color: #efefff;
+    color: #A47DAB;
+}
+
+
+.content {
+    width: 100%;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+#searchBar {
+    display: flex;
+    align-items: center;
+    background: #f1f1f1;
+    padding: 8px 15px;
+}
+
+#searchBar input {
+    border: none;
+    background: transparent;
+    outline: none;
+    margin-left: 10px;
+}
+
+#profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #7e57c2;
+}
+
+
+.scheduleHeader {
+    width: 95%;
+    margin: 40px auto 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.scheduleHeader h2 {
+    color: #4a148c;
+}
+
+.scheduleHeader button {
+    padding: 12px 20px;
+    border: none;
+    background-color: #D3D3FF;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    color: #4a148c;
+}
+
+.scheduleHeader button:hover {
+    transform: scale(1.05);
+    background-color: #A47DAB;
+    color: white;
+}
+
+.scheduleTable {
+    width: 95%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.scheduleTable th {
+    background-color: #A47DAB;
+    color: white;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 0.85em;
+}
+
+.scheduleTable td {
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.scheduleTable td:hover {
+    background-color: #fcfaff;
+    transform: scale(1.01);
+}
+
+
+.math { background-color: #d7d0ff !important; }
+.chem { background-color: #f0d5ff !important; }
+.social { background-color: #e6dcff !important; }
+.philo { background-color: #ddd4ff !important; }
+.english { background-color: #efe8ff !important; }
+
+
+.nextClasses {
+    width: 95%;
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.nextCard {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.nextCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.nextCard i {
+    background: white;
+    padding: 10px;
+    border-radius: 50%;
+    color: #A47DAB;
+}
+
+
+footer{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    background-color: #A47DAB;
+    color: white;
+    font-size: 18px;
+    div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        span{
+            color: white;
+        }
+    }
+}
+footer img{
+    border-radius: 50%;
+    width: 200px;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEIM - Login</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="icon" type="logo/icon" href="../imgs/iconoSEIM.png">
+</head>
+
+<body>
+
+    <header>
+        <h1>SEIM</h1>
+    </header>
+
+    <main class="main-content">
+        <section class="login-card">
+            <i class="material-icons main-icon">account_circle</i>
+            <h2>Certificación de Usuario</h2>
+
+            <form>
+                <div class="form-group">
+                    <label>USUARIO</label>
+                    <input type="text" placeholder="Nombre de usuario">
+                </div>
+
+                <div class="form-group">
+                    <label>CONTRASEÑA</label>
+                    <input type="password" placeholder="••••••••">
+                </div>
+
+                <div class="form-group">
+                    <label>ERES?</label>
+                    <select>
+                        <option value="select" disabled selected>Seleccione rol...</option>
+                        <option value="docente">Docente</option>
+                        <option value="alumno">Estudiante</option>
+                    </select>
+                </div>
+
+                <button type="button" class="btn-ingresar" id="btn-ingresar" onclick="interfazOption()">INGRESAR</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        &copy; SEIM 2026. Sistema de Evaluación Institucional Modular
+    </footer>
+    <script>
+        function interfazOption() {
+            let rangoSelect = document.querySelector('select');
+            let selectedOption = rangoSelect.value;
+            if (selectedOption === 'docente') {
+                window.location.href = '../html/profesor/interfaz_Profesor.html';
+            } else if (selectedOption === 'alumno') {
+                window.location.href = '../html/index.html';
+            } else {
+                alert('Por favor seleccione un rol');
+            }
+        }
+    </script>
+</body>
+
+</html>
